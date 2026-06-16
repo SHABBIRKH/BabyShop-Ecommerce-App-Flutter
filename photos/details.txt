@@ -1,0 +1,15 @@
+this project is a complete babyshop ecommerce app for all kinds of baby accessories. built using flutter.
+the app offers almost all kinds of features and functionalites you would need for your ecommerce app. 
+which includes: 
+ simple and friendly user interface.
+ a product page with the category option to make it easier to look at your desired product.
+ smooth and friendly add to cart, checkout and billing functionalities.
+ an orders page that shows the status of your order.   
+a diverse admin panel for managing products, categories and user orders. which includes:
+ a dashboard to display all the stats and recent products.
+ crud operation for products, categories, and users. 
+ a confirmation page for all the orders. 
+this is our first ecommerce app that we made in flutter so ofcourse there will be some mistakes. 
+ 
+
+ 
